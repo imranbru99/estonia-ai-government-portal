@@ -1,0 +1,748 @@
+{
+  "name": "Estonia",
+  "slug": "estonia",
+  "iso2": "EE",
+  "accent": "#0072CE",
+  "capital": "Tallinn",
+  "officialName": "Eesti Vabariik",
+  "tagline": "Tallinn and the maakonnad, through Kristen Michal's cabinet.",
+  "population": "About 1.3 million",
+  "departmentsOnline": 12,
+  "languages": [
+    "Estonian"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Michal's cabinet, with health inside social affairs as Estonia organises it.",
+    "Maakond, municipality and settlement.",
+    "The ID-card, Tervisekassa and the education ministry stay distinct."
+  ],
+  "priorityServices": [
+    "riigikantselei",
+    "rahandus",
+    "valis",
+    "majandus",
+    "justiits",
+    "kaitse"
+  ],
+  "nationalFocus": "Route clinical questions to the social-affairs ministry and the Tervisekassa, and school questions to education and research.",
+  "geo": {
+    "levels": [
+      "Maakond",
+      "Omavalitsus",
+      "Asula"
+    ],
+    "regions": [
+      {
+        "name": "Harju maakond",
+        "districts": [
+          {
+            "name": "Tallinn",
+            "areas": [
+              "Kesklinn",
+              "Põhja-Tallinn",
+              "Lasnamäe",
+              "Mustamäe"
+            ]
+          },
+          {
+            "name": "Harku vald",
+            "areas": [
+              "Tabasalu",
+              "Harku"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tartu maakond",
+        "districts": [
+          {
+            "name": "Tartu",
+            "areas": [
+              "Kesklinn",
+              "Annelinn",
+              "Karlova"
+            ]
+          },
+          {
+            "name": "Elva vald",
+            "areas": [
+              "Elva",
+              "Rõngu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ida-Viru maakond",
+        "districts": [
+          {
+            "name": "Narva",
+            "areas": [
+              "Narva",
+              "Kreenholm"
+            ]
+          },
+          {
+            "name": "Jõhvi vald",
+            "areas": [
+              "Jõhvi",
+              "Tammiku"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pärnu maakond",
+        "districts": [
+          {
+            "name": "Pärnu",
+            "areas": [
+              "Kesklinn",
+              "Mai"
+            ]
+          },
+          {
+            "name": "Tori vald",
+            "areas": [
+              "Sindi",
+              "Tori"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saare maakond",
+        "districts": [
+          {
+            "name": "Kuressaare",
+            "areas": [
+              "Kuressaare",
+              "Kudjape"
+            ]
+          },
+          {
+            "name": "Saaremaa vald",
+            "areas": [
+              "Orissaare",
+              "Kihelkonna"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lääne-Viru maakond",
+        "districts": [
+          {
+            "name": "Rakvere",
+            "areas": [
+              "Rakvere",
+              "Sõmeru"
+            ]
+          },
+          {
+            "name": "Vinni vald",
+            "areas": [
+              "Vinni",
+              "Pajusti"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state and the prime minister, backed by the Riigikogu, leads the government.",
+  "executive": "President Ülle Madise is head of state and Prime Minister Kristen Michal leads the government. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Estonia services for Kristen Michal's cabinet: Sotsiaalministeerium and the Tervisekassa, Haridus- ja Teadusministeerium, and the e-residency desk, across the maakonnad.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kristen_Michal%27s_cabinet",
+    "https://valitsus.ee/"
+  ],
+  "ministries": [
+    {
+      "slug": "riigikantselei",
+      "name": "Riigikantselei (Government Office)",
+      "description": "Riigikantselei (Government Office) is the desk residents of Eesti Vabariik use for Valitsuse otsus, Koalitsioonilepe, and Pöördumine riigikantseleisse. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Valitsuse otsus",
+          "description": "Valitsuse otsus is a live service of Riigikantselei (Government Office). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Koalitsioonilepe",
+          "description": "Koalitsioonilepe is a live service of Riigikantselei (Government Office). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pöördumine riigikantseleisse",
+          "description": "Pöördumine riigikantseleisse is a live service of Riigikantselei (Government Office). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Valitsuse otsus file was sent back because the name on the form does not match the civil register used by Riigikantselei (Government Office).",
+        "The receipt for Koalitsioonilepe is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pöördumine riigikantseleisse without travelling twice."
+      ],
+      "documentTips": [
+        "For Valitsuse otsus, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Koalitsioonilepe, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Valitsuse otsus",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Riigikantselei (Government Office). Ask whether Valitsuse otsus is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Valitsuse otsus with the name and date already held for Koalitsioonilepe."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pöördumine riigikantseleisse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rahandus",
+      "name": "Rahandusministeerium (Finance)",
+      "description": "Rahandusministeerium (Finance) is the desk residents of Eesti Vabariik use for Tulumaksu deklaratsioon, Käibemaksukohustus, and Maksuvõla puudumise tõend. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Tulumaksu deklaratsioon",
+          "description": "Tulumaksu deklaratsioon is a live service of Rahandusministeerium (Finance). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Käibemaksukohustus",
+          "description": "Käibemaksukohustus is a live service of Rahandusministeerium (Finance). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Maksuvõla puudumise tõend",
+          "description": "Maksuvõla puudumise tõend is a live service of Rahandusministeerium (Finance). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Tulumaksu deklaratsioon file was sent back because the name on the form does not match the civil register used by Rahandusministeerium (Finance).",
+        "The receipt for Käibemaksukohustus is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Maksuvõla puudumise tõend without travelling twice."
+      ],
+      "documentTips": [
+        "For Tulumaksu deklaratsioon, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Käibemaksukohustus, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tulumaksu deklaratsioon",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Rahandusministeerium (Finance). Ask whether Tulumaksu deklaratsioon is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Tulumaksu deklaratsioon with the name and date already held for Käibemaksukohustus."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Maksuvõla puudumise tõend."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "valis",
+      "name": "Välisministeerium (Foreign Affairs)",
+      "description": "Välisministeerium (Foreign Affairs) is the desk residents of Eesti Vabariik use for Eesti pass, Apostill, and Konsulaarregistreering. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Eesti pass",
+          "description": "Eesti pass is a live service of Välisministeerium (Foreign Affairs). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostill",
+          "description": "Apostill is a live service of Välisministeerium (Foreign Affairs). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Konsulaarregistreering",
+          "description": "Konsulaarregistreering is a live service of Välisministeerium (Foreign Affairs). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Eesti pass file was sent back because the name on the form does not match the civil register used by Välisministeerium (Foreign Affairs).",
+        "The receipt for Apostill is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Konsulaarregistreering without travelling twice."
+      ],
+      "documentTips": [
+        "For Eesti pass, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apostill, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Eesti pass",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Välisministeerium (Foreign Affairs). Ask whether Eesti pass is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Eesti pass with the name and date already held for Apostill."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Konsulaarregistreering."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "majandus",
+      "name": "Majandus- ja Kommunikatsiooniministeerium (Economic Affairs and Communications)",
+      "description": "Majandus- ja Kommunikatsiooniministeerium (Economic Affairs and Communications) is the desk residents of Eesti Vabariik use for Juhiluba, Sõiduki registreerimine, and Sideettevõtja tegevusluba. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Train",
+      "services": [
+        {
+          "name": "Juhiluba",
+          "description": "Juhiluba is a live service of Majandus- ja Kommunikatsiooniministeerium (Economic Affairs and Communications). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sõiduki registreerimine",
+          "description": "Sõiduki registreerimine is a live service of Majandus- ja Kommunikatsiooniministeerium (Economic Affairs and Communications). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sideettevõtja tegevusluba",
+          "description": "Sideettevõtja tegevusluba is a live service of Majandus- ja Kommunikatsiooniministeerium (Economic Affairs and Communications). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Juhiluba file was sent back because the name on the form does not match the civil register used by Majandus- ja Kommunikatsiooniministeerium (Economic Affairs and Communications).",
+        "The receipt for Sõiduki registreerimine is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Sideettevõtja tegevusluba without travelling twice."
+      ],
+      "documentTips": [
+        "For Juhiluba, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Sõiduki registreerimine, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Juhiluba",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Majandus- ja Kommunikatsiooniministeerium (Economic Affairs and Communications). Ask whether Juhiluba is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Juhiluba with the name and date already held for Sõiduki registreerimine."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Sideettevõtja tegevusluba."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justiits",
+      "name": "Justiitsministeerium (Justice)",
+      "description": "Justiitsministeerium (Justice) is the desk residents of Eesti Vabariik use for Karistusregistri väljavõte, Notariaalne tõestamine, and Äriregistri kanne. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Karistusregistri väljavõte",
+          "description": "Karistusregistri väljavõte is a live service of Justiitsministeerium (Justice). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Notariaalne tõestamine",
+          "description": "Notariaalne tõestamine is a live service of Justiitsministeerium (Justice). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Äriregistri kanne",
+          "description": "Äriregistri kanne is a live service of Justiitsministeerium (Justice). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Karistusregistri väljavõte file was sent back because the name on the form does not match the civil register used by Justiitsministeerium (Justice).",
+        "The receipt for Notariaalne tõestamine is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Äriregistri kanne without travelling twice."
+      ],
+      "documentTips": [
+        "For Karistusregistri väljavõte, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Notariaalne tõestamine, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Karistusregistri väljavõte",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Justiitsministeerium (Justice). Ask whether Karistusregistri väljavõte is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Karistusregistri väljavõte with the name and date already held for Notariaalne tõestamine."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Äriregistri kanne."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kaitse",
+      "name": "Kaitseministeerium (Defence)",
+      "description": "Kaitseministeerium (Defence) is the desk residents of Eesti Vabariik use for Kaitseväeteenistus, Reservis olek, and Kaitseliidu liikmelisus. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Kaitseväeteenistus",
+          "description": "Kaitseväeteenistus is a live service of Kaitseministeerium (Defence). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reservis olek",
+          "description": "Reservis olek is a live service of Kaitseministeerium (Defence). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kaitseliidu liikmelisus",
+          "description": "Kaitseliidu liikmelisus is a live service of Kaitseministeerium (Defence). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kaitseväeteenistus file was sent back because the name on the form does not match the civil register used by Kaitseministeerium (Defence).",
+        "The receipt for Reservis olek is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kaitseliidu liikmelisus without travelling twice."
+      ],
+      "documentTips": [
+        "For Kaitseväeteenistus, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Reservis olek, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kaitseväeteenistus",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kaitseministeerium (Defence). Ask whether Kaitseväeteenistus is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kaitseväeteenistus with the name and date already held for Reservis olek."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kaitseliidu liikmelisus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kultuur",
+      "name": "Kultuuriministeerium (Culture)",
+      "description": "Kultuuriministeerium (Culture) is the desk residents of Eesti Vabariik use for Kultuuritoetus, Muinsuskaitse, and Raamatukogu registreering. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Kultuuritoetus",
+          "description": "Kultuuritoetus is a live service of Kultuuriministeerium (Culture). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Muinsuskaitse",
+          "description": "Muinsuskaitse is a live service of Kultuuriministeerium (Culture). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Raamatukogu registreering",
+          "description": "Raamatukogu registreering is a live service of Kultuuriministeerium (Culture). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kultuuritoetus file was sent back because the name on the form does not match the civil register used by Kultuuriministeerium (Culture).",
+        "The receipt for Muinsuskaitse is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Raamatukogu registreering without travelling twice."
+      ],
+      "documentTips": [
+        "For Kultuuritoetus, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Muinsuskaitse, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kultuuritoetus",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kultuuriministeerium (Culture). Ask whether Kultuuritoetus is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kultuuritoetus with the name and date already held for Muinsuskaitse."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Raamatukogu registreering."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sise",
+      "name": "Siseministeerium (Interior)",
+      "description": "Siseministeerium (Interior) is the desk residents of Eesti Vabariik use for ID-kaart, Elukoha registreerimine, and Politsei menetlusnumber. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "ID-kaart",
+          "description": "ID-kaart is a live service of Siseministeerium (Interior). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Elukoha registreerimine",
+          "description": "Elukoha registreerimine is a live service of Siseministeerium (Interior). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Politsei menetlusnumber",
+          "description": "Politsei menetlusnumber is a live service of Siseministeerium (Interior). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A ID-kaart file was sent back because the name on the form does not match the civil register used by Siseministeerium (Interior).",
+        "The receipt for Elukoha registreerimine is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Politsei menetlusnumber without travelling twice."
+      ],
+      "documentTips": [
+        "For ID-kaart, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Elukoha registreerimine, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ID-kaart",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Siseministeerium (Interior). Ask whether ID-kaart is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for ID-kaart with the name and date already held for Elukoha registreerimine."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Politsei menetlusnumber."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "haridus",
+      "name": "Haridus- ja Teadusministeerium (Education and Research)",
+      "description": "Haridus- ja Teadusministeerium (Education and Research) is the desk residents of Eesti Vabariik use for Koolikoha taotlus, Lõputunnistus, and Õppetoetus. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Koolikoha taotlus",
+          "description": "Koolikoha taotlus is a live service of Haridus- ja Teadusministeerium (Education and Research). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Lõputunnistus",
+          "description": "Lõputunnistus is a live service of Haridus- ja Teadusministeerium (Education and Research). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Õppetoetus",
+          "description": "Õppetoetus is a live service of Haridus- ja Teadusministeerium (Education and Research). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Koolikoha taotlus file was sent back because the name on the form does not match the civil register used by Haridus- ja Teadusministeerium (Education and Research).",
+        "The receipt for Lõputunnistus is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Õppetoetus without travelling twice."
+      ],
+      "documentTips": [
+        "For Koolikoha taotlus, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Lõputunnistus, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Koolikoha taotlus",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Haridus- ja Teadusministeerium (Education and Research). Ask whether Koolikoha taotlus is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Koolikoha taotlus with the name and date already held for Lõputunnistus."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Õppetoetus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kliima",
+      "name": "Kliimaministeerium (Climate)",
+      "description": "Kliimaministeerium (Climate) is the desk residents of Eesti Vabariik use for Keskkonnaluba, Jäätmekäitlus, and Kliimatoetus. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Keskkonnaluba",
+          "description": "Keskkonnaluba is a live service of Kliimaministeerium (Climate). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Jäätmekäitlus",
+          "description": "Jäätmekäitlus is a live service of Kliimaministeerium (Climate). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kliimatoetus",
+          "description": "Kliimatoetus is a live service of Kliimaministeerium (Climate). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Keskkonnaluba file was sent back because the name on the form does not match the civil register used by Kliimaministeerium (Climate).",
+        "The receipt for Jäätmekäitlus is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kliimatoetus without travelling twice."
+      ],
+      "documentTips": [
+        "For Keskkonnaluba, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Jäätmekäitlus, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Keskkonnaluba",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kliimaministeerium (Climate). Ask whether Keskkonnaluba is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Keskkonnaluba with the name and date already held for Jäätmekäitlus."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kliimatoetus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sotsiaal",
+      "name": "Sotsiaalministeerium (Social Affairs)",
+      "description": "Sotsiaalministeerium (Social Affairs) is the desk residents of Eesti Vabariik use for Tervisekassa kindlustus, Perearsti nimistu, and Töövõimetoetus. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Tervisekassa kindlustus",
+          "description": "Tervisekassa kindlustus is a live service of Sotsiaalministeerium (Social Affairs). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Perearsti nimistu",
+          "description": "Perearsti nimistu is a live service of Sotsiaalministeerium (Social Affairs). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Töövõimetoetus",
+          "description": "Töövõimetoetus is a live service of Sotsiaalministeerium (Social Affairs). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Tervisekassa kindlustus file was sent back because the name on the form does not match the civil register used by Sotsiaalministeerium (Social Affairs).",
+        "The receipt for Perearsti nimistu is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Töövõimetoetus without travelling twice."
+      ],
+      "documentTips": [
+        "For Tervisekassa kindlustus, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Perearsti nimistu, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tervisekassa kindlustus",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Sotsiaalministeerium (Social Affairs). Ask whether Tervisekassa kindlustus is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Tervisekassa kindlustus with the name and date already held for Perearsti nimistu."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Töövõimetoetus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "regionaal",
+      "name": "Regionaal- ja Põllumajandusministeerium (Regional Affairs and Agriculture)",
+      "description": "Regionaal- ja Põllumajandusministeerium (Regional Affairs and Agriculture) is the desk residents of Eesti Vabariik use for Pindalatoetus, Loomade register, and Kohaliku omaalgatuse programm. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Pindalatoetus",
+          "description": "Pindalatoetus is a live service of Regionaal- ja Põllumajandusministeerium (Regional Affairs and Agriculture). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Loomade register",
+          "description": "Loomade register is a live service of Regionaal- ja Põllumajandusministeerium (Regional Affairs and Agriculture). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kohaliku omaalgatuse programm",
+          "description": "Kohaliku omaalgatuse programm is a live service of Regionaal- ja Põllumajandusministeerium (Regional Affairs and Agriculture). The counter in Eesti Vabariik records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pindalatoetus file was sent back because the name on the form does not match the civil register used by Regionaal- ja Põllumajandusministeerium (Regional Affairs and Agriculture).",
+        "The receipt for Loomade register is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kohaliku omaalgatuse programm without travelling twice."
+      ],
+      "documentTips": [
+        "For Pindalatoetus, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Loomade register, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pindalatoetus",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Regionaal- ja Põllumajandusministeerium (Regional Affairs and Agriculture). Ask whether Pindalatoetus is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pindalatoetus with the name and date already held for Loomade register."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kohaliku omaalgatuse programm."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
